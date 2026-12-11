@@ -12,7 +12,7 @@ Currently building **frontend** (with a bit of **backend** on the side), tinkeri
 
 ### 🛠️ Tech & Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,git,linux,raspberrypi," />
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,linux,raspberrypi," />
 </p>
 
 ### 🖥️ Setup
