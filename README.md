@@ -10,6 +10,9 @@ Currently building **frontend** (with a bit of **backend** on the side), tinkeri
 
 ---
 
+### 🚀 Currently Working On
+* **[Medrunner-RPC](https://github.com/Sintaxytb/Medrunner-RPC)** — A Discord Rich Presence integration built for [Medrunner](https://medrunner.space).
+
 ### 🛠️ Tech & Tools
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,git,linux,raspberrypi," />
