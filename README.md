@@ -4,7 +4,7 @@
 
 **18-year-old developer from Île-de-France 🇫🇷**
 
-Currently building for the **frontend** (with a bit of **backend** on the side), tinkering with self-hosted services on a **Raspberry Pi 5**, and living inside **Nvim and Nano**
+Currently building **frontend** (with a bit of **backend** on the side), tinkering with self-hosted services on a **Raspberry Pi 5**, and living inside **Nvim and Nano**
 
 </div>
 
@@ -24,3 +24,5 @@ Currently building for the **frontend** (with a bit of **backend** on the side),
   <img src="https://github-stats-extended.vercel.app/api?username=Sintaxytb&show_icons=true&theme=tokyonight" height="165" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sintaxytb&layout=compact&theme=tokyonight" height="165" />
 </p>
+
+Any of you know how to center a div ?
